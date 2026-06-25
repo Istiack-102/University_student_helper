@@ -26,39 +26,33 @@ public class FreeResourcesScreen {
         root.setPadding(new Insets(25));
         root.setStyle("-fx-background-color: #f8fafc;");
 
-        // 🎯 স্ক্রিন টাইটেল
         Label titleLabel = new Label("🎯 BUP Global Free Educational Resources");
         titleLabel.setFont(Font.font("Arial", FontWeight.BOLD, 24));
         titleLabel.setStyle("-fx-text-fill: #1e293b;");
 
-        // 🔍 সার্চেবল সাজেশন বক্স প্যানেল (ডিপার্টমেন্ট, কোর্স এবং রিসোর্স টাইপ)
         HBox filterRow = new HBox(15);
         filterRow.setAlignment(Pos.CENTER_LEFT);
 
-        // ১. ডিপার্টমেন্ট সাজেশন বক্স
         ComboBox<String> cmbDept = new ComboBox<>();
         cmbDept.setPromptText("Select Dept");
         cmbDept.setEditable(true);
         cmbDept.setPrefWidth(150);
 
-        // ২. কোর্স সাজেশন বক্স
         ComboBox<String> cmbCourse = new ComboBox<>();
         cmbCourse.setPromptText("Select Course");
         cmbCourse.setEditable(true);
         cmbCourse.setPrefWidth(180);
-        cmbCourse.setDisable(true); // শুরুতে লক থাকবে
+        cmbCourse.setDisable(true);
 
-        // ৩. রিসোর্স টাইপ সাজেশন বক্স (PDF, NOTE, VIDEO_LINK)
         ComboBox<String> cmbType = new ComboBox<>();
         cmbType.setPromptText("Select Type");
         cmbType.setEditable(true);
         cmbType.setPrefWidth(150);
 
-        // টাইপের ফিক্সড অপশনগুলো লোড করা
         ObservableList<String> allTypes = FXCollections.observableArrayList("ALL", "PDF", "NOTE", "VIDEO_LINK");
         cmbType.setItems(allTypes);
         makeSearchable(cmbType, allTypes);
-        cmbType.setValue("ALL"); // ডিফল্ট ভ্যালু ALL
+        cmbType.setValue("ALL");
 
         Button btnClearFilter = new Button("🔄 Reset Filter");
         btnClearFilter.setStyle("-fx-background-color: #ef4444; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;");
@@ -70,7 +64,6 @@ public class FreeResourcesScreen {
                 btnClearFilter
         );
 
-        // 📊 রিসোর্স টেবিল ভিউ তৈরি
         tableView = new TableView<>();
 
         TableColumn<Resource, String> colTitle = new TableColumn<>("Resource Title");
@@ -95,16 +88,13 @@ public class FreeResourcesScreen {
 
         tableView.getColumns().addAll(colTitle, colDept, colCourse, colType, colRole, colRating);
 
-        // 🔄 প্রাথমিক ডেটা লোড (DAO থেকে)
         masterData = FXCollections.observableArrayList(resourceDAO.getAllGlobalResources());
         tableView.setItems(masterData);
 
-        // 📥 DAO এর মাধ্যমে ডিপার্টমেন্ট সাজেশন বক্সে লোড করা
         ObservableList<String> allDepts = FXCollections.observableArrayList(resourceDAO.getAllDepartments());
         cmbDept.setItems(allDepts);
         makeSearchable(cmbDept, allDepts);
 
-        // ⚡ ইভেন্ট ১: ডিপার্টমেন্ট সিলেক্ট বা চেঞ্জ হলে কোর্স সাজেশন আপডেট ও ফিল্টার হবে
         cmbDept.getSelectionModel().selectedItemProperty().addListener((observable, oldValue, newValue) -> {
             if (newValue != null && allDepts.contains(newValue)) {
                 ObservableList<String> associatedCourses = FXCollections.observableArrayList(resourceDAO.getCoursesByDepartment(newValue));
@@ -112,12 +102,10 @@ public class FreeResourcesScreen {
                 cmbCourse.setDisable(false);
                 makeSearchable(cmbCourse, associatedCourses);
 
-                // টেবিল ফিল্টার কল (কোর্স তখনো সিলেক্ট হয়নি তাই null)
                 filterTableData(newValue, null, cmbType.getValue());
             }
         });
 
-        // ⚡ ইভেন্ট ২: কোর্স সিলেক্ট করলে সেই ডিপার্টমেন্ট, কোর্স ও টাইপ অনুযায়ী সর্ট হবে
         cmbCourse.getSelectionModel().selectedItemProperty().addListener((observable, oldValue, newValue) -> {
             String selectedDept = cmbDept.getValue();
             if (selectedDept != null && newValue != null && cmbCourse.getItems().contains(newValue)) {
@@ -125,14 +113,12 @@ public class FreeResourcesScreen {
             }
         });
 
-        // ⚡ ইভেন্ট ৩: রিসোর্স টাইপ সিলেক্ট করলে আগের ফিল্টারগুলোর সাথে ম্যাচ করে সর্ট হবে
         cmbType.getSelectionModel().selectedItemProperty().addListener((observable, oldValue, newValue) -> {
             if (newValue != null) {
                 filterTableData(cmbDept.getValue(), cmbCourse.getValue(), newValue);
             }
         });
 
-        // ⚡ ইভেন্ট ৪: রিসেট বাটন
         btnClearFilter.setOnAction(e -> {
             cmbDept.setValue(null);
             cmbCourse.setValue(null);
@@ -143,7 +129,6 @@ public class FreeResourcesScreen {
             tableView.setItems(masterData);
         });
 
-        // 🔗 একশন ৫: ডাবল ক্লিকে ফাইল বা ওয়েব লিঙ্ক নিরাপদে ওপেন করা
         tableView.setRowFactory(tv -> {
             TableRow<Resource> row = new TableRow<>();
             row.setOnMouseClicked(event -> {
@@ -155,7 +140,6 @@ public class FreeResourcesScreen {
             return row;
         });
 
-        // ⭐ রেটিং প্যানেল
         HBox ratingBox = new HBox(15);
         ratingBox.setAlignment(Pos.CENTER_LEFT);
         ratingBox.setPadding(new Insets(10, 0, 0, 0));
@@ -199,7 +183,6 @@ public class FreeResourcesScreen {
         return root;
     }
 
-    // 🛠️ সাজেস্ট বক্স টাইপিং ফিল্টারিং মেথড (StackOverflow Error এবং ইনফিনিট লুপ প্রুফ ফিক্স)
     private void makeSearchable(ComboBox<String> comboBox, ObservableList<String> originalItems) {
         final boolean[] isUpdating = {false};
 
@@ -229,18 +212,14 @@ public class FreeResourcesScreen {
         });
     }
 
-    // 🛠️ ৩-লেয়ার মাল্টিপল ফিল্টারিং লজিক (Dept, Course, Type)
     private void filterTableData(String deptCode, String courseCode, String resourceType) {
         ObservableList<Resource> filteredList = FXCollections.observableArrayList();
 
         for (Resource res : masterData) {
-            // ১. ডিপার্টমেন্ট চেক (ডিপার্টমেন্ট সিলেক্ট না থাকলে সব ট্রু)
             boolean matchDept = (deptCode == null || res.getDeptCode().equalsIgnoreCase(deptCode));
 
-            // ২. কোর্স চেক (কোর্স সিলেক্ট না থাকলে সব ট্রু)
             boolean matchCourse = (courseCode == null || res.getCourseCode().equalsIgnoreCase(courseCode));
 
-            // ৩. টাইপ চেক (ALL সিলেক্ট থাকলে বা ফাকা থাকলে সব ট্রু, নতুবা স্পেসিফিক টাইপ মিলতে হবে)
             boolean matchType = (resourceType == null || resourceType.equalsIgnoreCase("ALL") || res.getResourceType().equalsIgnoreCase(resourceType));
 
             if (matchDept && matchCourse && matchType) {
@@ -250,25 +229,22 @@ public class FreeResourcesScreen {
         tableView.setItems(filteredList);
     }
 
-    // 🛠️ লোকাল ফাইল (C:\...) এবং ওয়েব লিংক (https://...) উভয়কেই ওপেকের (Opaque) এরর ছাড়া ওপেন করার ফিক্সড মেথড
     private void openResourceLink(String pathOrUrl) {
         if (pathOrUrl == null || pathOrUrl.trim().isEmpty()) {
             return;
         }
 
         try {
-            // 🌐 যদি এটি একটি ইন্টারনেট ওয়েব লিংক হয় (যেমন YouTube, Google Drive, External URL)
             if (pathOrUrl.toLowerCase().startsWith("http://") || pathOrUrl.toLowerCase().startsWith("https://")) {
                 if (java.awt.Desktop.isDesktopSupported() && java.awt.Desktop.getDesktop().isSupported(java.awt.Desktop.Action.BROWSE)) {
                     java.awt.Desktop.getDesktop().browse(new java.net.URI(pathOrUrl));
                 }
             }
-            // 📂 যদি এটি উইন্ডোজের লোকাল ফাইল পাথ হয় (যেমন C:\Users\...)
             else {
                 File file = new File(pathOrUrl);
                 if (file.exists()) {
                     if (java.awt.Desktop.isDesktopSupported() && java.awt.Desktop.getDesktop().isSupported(java.awt.Desktop.Action.OPEN)) {
-                        java.awt.Desktop.getDesktop().open(file); // উইন্ডোজের ডিফল্ট অ্যাপ (Adobe Reader/Chrome) দিয়ে সরাসরি পিডিএফ ওপেন হবে
+                        java.awt.Desktop.getDesktop().open(file);
                     }
                 } else {
                     Platform.runLater(() -> {

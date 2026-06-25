@@ -25,7 +25,6 @@ public class ContributionScreen {
     private TableView<Resource> tableView;
     private ObservableList<Resource> masterData;
 
-    // গ্লোবাল ফিল্ড হিসেবে ডিক্লেয়ার করা হলো যাতে সব মেথড থেকে অ্যাক্সেস করা যায়
     private ComboBox<String> cmbScope, cmbDept, cmbCourse, cmbType;
 
     public VBox createContributionView(int uploaderId, String uploaderRole) {
@@ -33,7 +32,6 @@ public class ContributionScreen {
         root.setPadding(new Insets(25));
         root.setStyle("-fx-background-color: #f8fafc;");
 
-        // Header
         HBox headerRow = new HBox();
         Label titleLabel = new Label("📢 Resources Hub & Contributions");
         titleLabel.setFont(Font.font("Arial", FontWeight.BOLD, 24));
@@ -43,7 +41,6 @@ public class ContributionScreen {
         btnUploadNew.setOnAction(e -> openUploadModal(uploaderId, uploaderRole));
         headerRow.getChildren().addAll(titleLabel, spacer, btnUploadNew);
 
-        // Filters
         HBox filterRow = new HBox(12);
         cmbScope = new ComboBox<>(); cmbScope.getItems().addAll("ALL RESOURCES", "MY CONTRIBUTIONS"); cmbScope.setValue("MY CONTRIBUTIONS");
         cmbDept = new ComboBox<>(); cmbDept.setPromptText("Select Dept"); cmbDept.setEditable(true);
@@ -55,7 +52,6 @@ public class ContributionScreen {
 
         filterRow.getChildren().addAll(new Label("View:"), cmbScope, new Label("Dept:"), cmbDept, new Label("Course:"), cmbCourse, new Label("Type:"), cmbType, btnClearFilter);
 
-        // Table
         tableView = new TableView<>();
         tableView.getColumns().addAll(
                 createCol("Title", "title", 180), createCol("Dept", "deptCode", 80),
@@ -63,7 +59,6 @@ public class ContributionScreen {
                 createCol("Resource Link", "fileOrLinkUrl", 220), createCol("Avg Rating", "averageRating", 100)
         );
 
-        // Listeners
         cmbScope.setOnAction(e -> filterTableData(uploaderId, uploaderRole));
         cmbDept.setOnAction(e -> {
             String dept = cmbDept.getValue();
@@ -80,7 +75,6 @@ public class ContributionScreen {
             filterTableData(uploaderId, uploaderRole);
         });
 
-        // Init
         cmbDept.setItems(FXCollections.observableArrayList(resourceDAO.getAllDepartments()));
         filterTableData(uploaderId, uploaderRole);
 
@@ -94,7 +88,6 @@ public class ContributionScreen {
         String course = cmbCourse.getValue();
         String type = cmbType.getValue();
 
-        // ডাইনামিক ডেটা সোর্স
         if ("MY CONTRIBUTIONS".equalsIgnoreCase(scope)) {
             masterData = FXCollections.observableArrayList(resourceDAO.getMyContent(uploaderId, uploaderRole));
         } else {
@@ -250,11 +243,9 @@ public class ContributionScreen {
                 finalUrlOrPath = selectedFile[0].getAbsolutePath();
             }
 
-            // 🎯 ফিক্স: ইনডেক্স মেথড বাদ দিয়ে সরাসরি DAO থেকে নিখুঁত ডাটাবেজ আইডি তুলে আনা
             int deptId = resourceDAO.getDepartmentIdByName(selectedDept);
             int courseId = resourceDAO.getCourseIdByName(selectedCourse);
 
-            // যদি টাইপিংয়ের কারণে ডাটাবেজে ভুল নাম সাবমিট করতে যায়
             if (deptId == -1 || courseId == -1) {
                 new Alert(Alert.AlertType.ERROR, "Selected Department or Course is invalid! Please select from the list.").show();
                 return;
@@ -266,10 +257,8 @@ public class ContributionScreen {
             if (success) {
                 modal.close();
 
-                // সঠিক লাইনটি হবে এটি:
                 filterTableData(uploaderId, uploaderRole);
 
-                // প্রয়োজনে scope রিসেট করতে চাইলে এটি যোগ করতে পারেন:
                 cmbScope.setValue("MY CONTRIBUTIONS");
             } else {
                 new Alert(Alert.AlertType.ERROR, "Upload failed! Database issue.").show();
@@ -282,7 +271,6 @@ public class ContributionScreen {
         modal.showAndWait();
     }
 
-    // 🛠️ সম্পূর্ণ ফিক্সড এবং লুপ-প্রুফ সাজেস্ট باکس টাইপিং ফিল্টারিং মেথড (StackOverflow ফিক্স)
     private void makeSearchable(ComboBox<String> comboBox, ObservableList<String> originalItems) {
         final boolean[] isUpdating = {false};
 
@@ -312,25 +300,22 @@ public class ContributionScreen {
         });
     }
 
-    // 🛠️ ফিক্স: লোকাল ফাইল এবং ওয়েব লিংক উভয়কেই ওপেকের (Opaque) এরর ছাড়া নিরাপদে ওপেন করার মেথড
     private void openResourceLink(String pathOrUrl) {
         if (pathOrUrl == null || pathOrUrl.trim().isEmpty()) {
             return;
         }
 
         try {
-            // 🌐 যদি এটি একটি ইন্টারনেট ওয়েব লিংক হয় (যেমন YouTube, Drive, Link)
             if (pathOrUrl.toLowerCase().startsWith("http://") || pathOrUrl.toLowerCase().startsWith("https://")) {
                 if (java.awt.Desktop.isDesktopSupported() && java.awt.Desktop.getDesktop().isSupported(java.awt.Desktop.Action.BROWSE)) {
                     java.awt.Desktop.getDesktop().browse(new java.net.URI(pathOrUrl));
                 }
             }
-            // 📂 যদি এটি উইন্ডোজের লোকাল ফাইল পাথ হয় (যেমন C:\Users\...)
             else {
                 File file = new File(pathOrUrl);
                 if (file.exists()) {
                     if (java.awt.Desktop.isDesktopSupported() && java.awt.Desktop.getDesktop().isSupported(java.awt.Desktop.Action.OPEN)) {
-                        java.awt.Desktop.getDesktop().open(file); // উইন্ডোজের ডিফল্ট পিডিএফ রিডার/অ্যাপ দিয়ে ওপেন করবে
+                        java.awt.Desktop.getDesktop().open(file);
                     }
                 } else {
                     Platform.runLater(() -> {

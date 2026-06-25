@@ -18,13 +18,9 @@ import java.io.File;
 public class UserDashboard {
 
     public void showDashboard(Stage currentStage, user loggedInUser) {
-        // মূল লেআউট
         BorderPane mainLayout = new BorderPane();
         mainLayout.setStyle("-fx-background-color: #f1f5f9;");
 
-        // =========================================================================
-        // 🌐 ১. top_nav_bar (ন্যাভিগেশন বার)
-        // =========================================================================
         HBox navBar = new HBox(20);
         navBar.setPadding(new Insets(15, 30, 15, 30));
         navBar.setAlignment(Pos.CENTER_LEFT);
@@ -34,39 +30,32 @@ public class UserDashboard {
         logoLabel.setFont(Font.font("Arial", FontWeight.BOLD, 20));
         logoLabel.setStyle("-fx-text-fill: #F8FAFC;");
 
-        // মেনু বাটনসমূহ
         Button btnResources = createNavButton("Free Resources");
         Button btnProject = createNavButton("Project");
         Button btnContribution = createNavButton("Contribution");
         Button btnQuery = createNavButton("Query");
 
-        // বাটন অ্যাকশন
-        // পুরনো btnResources.setOnAction(e -> System.out.println(...)); এর জায়গায়:
         btnResources.setOnAction(e -> {
             FreeResourcesScreen screen = new FreeResourcesScreen();
             mainLayout.setCenter(screen.createFreeResourcesView(loggedInUser.getId(), "STUDENT"));
         });
         btnProject.setOnAction(e -> System.out.println("Project Clicked!"));
-        // 👑 আগের এই লাইনের পরিবর্তন: btnContribution.setOnAction(e -> System.out.println("Contribution Clicked!"));
         btnContribution.setOnAction(e -> {
             ContributionScreen contributionScreen = new ContributionScreen();
 
-            // mainLayout এর মাঝখানের অংশ পরিবর্তন করে কন্ট্রিবিউশন স্ক্রিনটি দেখাবে
             mainLayout.setCenter(contributionScreen.createContributionView(loggedInUser.getId(), "STUDENT"));
         });
         btnQuery.setOnAction(e -> System.out.println("Query Clicked!"));
 
-        // স্পেসার (মেনুগুলোকে বামে রেখে অ্যাকাউন্ট ও লগআউট বাটনকে ডানে নেওয়ার জন্য)
         HBox spacer = new HBox();
         HBox.setHgrow(spacer, Priority.ALWAYS);
 
-        // 👑 টপ রাইটের "Your Account" বাটন
+
         Button btnAccount = new Button("Your Account");
         btnAccount.setStyle("-fx-background-color: #38BDF8; -fx-text-fill: #1E293B; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand; -fx-background-radius: 5;");
         btnAccount.setPadding(new Insets(8, 16, 8, 16));
         btnAccount.setOnAction(e -> showProfileModal(currentStage, loggedInUser));
 
-        // 🚪 লগআউট বাটন (Top Right - Your Account এর পাশে)
         Button btnLogout = new Button("Log Out");
         btnLogout.setStyle("-fx-background-color: #EF4444; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand; -fx-background-radius: 5;");
         btnLogout.setPadding(new Insets(8, 15, 8, 15));
@@ -80,17 +69,13 @@ public class UserDashboard {
             loginStage.setTitle("University Student Helper - Login");
             loginStage.setMaximized(true);
 
-            currentStage.close(); // ড্যাশবোর্ড বন্ধ
-            loginStage.show();    // লগইন স্ক্রিন ওপেন
+            currentStage.close();
+            loginStage.show();
         });
 
-        // ন্যাভিগেশন বারে উপাদানগুলো সাজানো
         navBar.getChildren().addAll(logoLabel, btnResources, btnProject, btnContribution, btnQuery, spacer, btnAccount, btnLogout);
         mainLayout.setTop(navBar);
 
-        // =========================================================================
-        // 🎯 ২. সেন্ট্রাল কন্টেন্ট এরিয়া (মাঝখানে থাকবে)
-        // =========================================================================
         VBox contentArea = new VBox(15);
         contentArea.setAlignment(Pos.CENTER);
         contentArea.setPadding(new Insets(40));
@@ -112,10 +97,6 @@ public class UserDashboard {
         currentStage.setMaximized(true);
         currentStage.show();
     }
-
-    // =========================================================================
-    // 🖼️ ৩. প্রোফাইল পপআপ উইন্ডো (Your Account মডাল)
-    // =========================================================================
     private void showProfileModal(Stage ownerStage, user loggedInUser) {
         Stage modal = new Stage();
         modal.initModality(Modality.APPLICATION_MODAL);

@@ -18,25 +18,6 @@
       <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/User.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/util/DBConnection.java" afterDir="false" />
       <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/module-info.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/InstructorDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/ResourceDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/UserDAO.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/ContributionScreen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/FreeResourcesScreen.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/InstructorDashboard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Login_interface.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Signup_interface.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/UserDashboard.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/Resource.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/instructor.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/user.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/service/InstructorService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/service/UserService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/database_connection.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/hash_pass.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/strong_pass_check.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/schema.sql" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../../.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../.vscode/settings.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task02.cpp" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task02.exe" beforeDir="false" />
@@ -231,7 +212,7 @@
     </option>
   </component>
   <component name="Git.Settings">
-    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;customColor&quot;: &quot;&quot;,
@@ -250,7 +231,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "main",
+    "git-widget-placeholder": "master",
     "settings.editor.selected.configurable": "preferences.pluginManager"
   }
 }]]></component>

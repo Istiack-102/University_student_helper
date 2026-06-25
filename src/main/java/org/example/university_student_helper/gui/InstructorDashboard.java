@@ -35,8 +35,6 @@ public class InstructorDashboard {
         Button btnContribution = createNavButton("Contribution");
         Button btnQuery = createNavButton("Query");
 
-        // 🛠️ পুরনো লাইনের পরিবর্তে ডাইনামিক ভিউ লোড করার লজিক যুক্ত করা হলো
-        // পুরনো btnResources.setOnAction(e -> System.out.println(...)); এর জায়গায়:
         btnResources.setOnAction(e -> {
             FreeResourcesScreen screen = new FreeResourcesScreen();
             mainLayout.setCenter(screen.createFreeResourcesView(loggedInInstructor.getId(), "INSTRUCTOR"));
@@ -44,7 +42,6 @@ public class InstructorDashboard {
         btnProject.setOnAction(e -> System.out.println("Project Clicked!"));
         btnQuery.setOnAction(e -> System.out.println("Query Clicked!"));
 
-        // 🎯 Contribution বাটনে ক্লিক করলে মাঝখানের স্ক্রিনে কন্ট্রিবিউশন ভিউটি লোড হবে
         btnContribution.setOnAction(e -> {
             ContributionScreen contributionScreen = new ContributionScreen();
             mainLayout.setCenter(contributionScreen.createContributionView(loggedInInstructor.getId(), "INSTRUCTOR"));
@@ -78,7 +75,6 @@ public class InstructorDashboard {
         navBar.getChildren().addAll(logoLabel, btnResources, btnProject, btnContribution, btnQuery, spacer, btnAccount, btnLogout);
         mainLayout.setTop(navBar);
 
-        // সেন্ট্রাল এরিয়া (ডিফল্ট স্বাগতম বার্তা)
         VBox contentArea = new VBox(20);
         contentArea.setPadding(new Insets(40));
         contentArea.setAlignment(Pos.CENTER);

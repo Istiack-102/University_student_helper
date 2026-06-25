@@ -95,9 +95,6 @@ public class Login_interface {
         loginButton.setPrefHeight(40);
         loginButton.setStyle("-fx-background-color: #2196F3; -fx-text-fill: white; -fx-font-weight: bold; -fx-cursor: hand;");
 
-        // =========================================================================
-        // 🛠️ লগইন বাটন অ্যাকশন লিসেনার (ফিক্সড অংশ)
-        // =========================================================================
         loginButton.setOnAction(e -> {
             String username = usernameField.getText();
             String password = passwordField.getText();
@@ -176,11 +173,9 @@ public class Login_interface {
         Button btn = new Button(text);
         btn.setStyle("-fx-background-color: transparent; -fx-text-fill: #CBD5E1; -fx-font-size: 14px; -fx-font-weight: bold; -fx-cursor: hand;");
 
-        // মাউস হোভার ইফেক্ট
         btn.setOnMouseEntered(e -> btn.setStyle("-fx-background-color: transparent; -fx-text-fill: #FFFFFF; -fx-font-size: 14px; -fx-font-weight: bold;"));
         btn.setOnMouseExited(e -> btn.setStyle("-fx-background-color: transparent; -fx-text-fill: #CBD5E1; -fx-font-size: 14px; -fx-font-weight: bold;"));
 
-        // 🔒 লগইন ছাড়া বাটন ক্লিক করলে অ্যালার্ট দেখানোর লজিক
         btn.setOnAction(e -> {
             showAlert(
                     Alert.AlertType.WARNING,
