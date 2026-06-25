@@ -3,7 +3,6 @@ package org.example.university_student_helper.model;
 import java.time.LocalDateTime;
 
 public class user {
-    // 🛠️ ১. নতুন আইডি ভেরিয়েবল যুক্ত করা হলো
     private int id;
     private String fullName;
     private String username;
@@ -17,7 +16,6 @@ public class user {
 
     public user() {}
 
-    // 🛠️ ২. ডাটাবেজ থেকে ডেটা তুলে অবজেক্ট বানানোর জন্য এই নতুন কনস্ট্রাক্টরটি লাগবে
     public user(int id, String fullName, String username, String university, String studentId,
                 String cardPicUrl, String formalPicUrl, String email, String passwordHash, LocalDateTime createdAt) {
         this.id = id;
@@ -32,7 +30,6 @@ public class user {
         this.createdAt = createdAt;
     }
 
-    // সাইন-আপ বা নতুন ইউজার তৈরির কনস্ট্রাক্টর (আইডি ছাড়া)
     public user(String fullName, String username, String university, String studentId,
                 String cardPicUrl, String formalPicUrl, String email, String passwordHash) {
         this.fullName = fullName;
@@ -46,7 +43,6 @@ public class user {
         this.createdAt = LocalDateTime.now();
     }
 
-    // 🛠️ ৩. আইডি এর জন্য Getter এবং Setter
     public int getId() {
         return id;
     }

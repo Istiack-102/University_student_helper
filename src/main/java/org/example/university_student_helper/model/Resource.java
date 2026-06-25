@@ -13,10 +13,8 @@ public class Resource {
     private double averageRating;
     private Timestamp createdAt;
     private String uploaderRole;
-    // 🎯 এরর ফিক্স করার জন্য নতুন ফিল্ড যুক্ত করা হলো
     private int uploaderId;
 
-    // অল-আর্গুমেন্ট কনস্ট্রাক্টর (uploaderId সহ আপডেট করা হলো)
     public Resource(int id, String title, String description, String resourceType,
                     String fileOrLinkUrl, String deptCode, String courseCode,
                     double averageRating, Timestamp createdAt, int uploaderId, String uploaderRole) {
@@ -33,7 +31,6 @@ public class Resource {
         this.uploaderRole = uploaderRole;
     }
 
-    // Getters & Setters
     public int getId() { return id; }
     public String getTitle() { return title; }
     public String getDescription() { return description; }
@@ -45,7 +42,6 @@ public class Resource {
     public Timestamp getCreatedAt() { return createdAt; }
     public String getUploaderRole() { return uploaderRole; }
 
-    // 🚀 নতুন Getter মেথড (যা ContributionScreen ব্যবহার করবে)
     public int getUploaderId() { return uploaderId; }
 
     public void setUploaderRole(String uploaderRole) { this.uploaderRole = uploaderRole; }

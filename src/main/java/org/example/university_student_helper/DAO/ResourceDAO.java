@@ -9,7 +9,6 @@ import java.util.List;
 
 public class ResourceDAO {
 
-    // 👤 ইউজারের নিজস্ব আপলোড করা সব কনটেন্ট তুলে আনা (Average Rating সহ)
     public List<Resource> getMyContent(int uploaderId, String uploaderRole) {
         List<Resource> list = new ArrayList<>();
 
@@ -53,7 +52,6 @@ public class ResourceDAO {
         return list;
     }
 
-    // 📥 নতুন রিসোর্স ডাটাবেজে আপলোড/সেভ করা
     public boolean uploadResource(int deptId, int courseId, int uploaderId, String uploaderRole,
                                   String title, String desc, String type, String url) {
         String query = "INSERT INTO resources (dept_id, course_id, uploader_id, uploader_role, title, description, resource_type, file_or_link_url) VALUES (?, ?, ?, ?, ?, ?, ?, ?)";
@@ -77,7 +75,6 @@ public class ResourceDAO {
         }
     }
 
-    // 🌍 ডাটাবেজ থেকে সবার আপলোড করা গ্লোবাম রিসোর্স তুলে আনা (অ্যাভারেজ রেটিং সহ)
     public List<Resource> getAllGlobalResources() {
         List<Resource> list = new ArrayList<>();
 
@@ -116,7 +113,6 @@ public class ResourceDAO {
         return list;
     }
 
-    // ⭐️ কোনো রিসোর্সে ১-৫ স্টার রেটিং সাবমিট বা আপডেট করা (UPSERT লজিক)
     public boolean submitOrUpdateRating(int resourceId, int raterId, String raterRole, int ratingValue) {
         String query = "INSERT INTO ratings (resource_id, rater_id, rater_role, rating_value) VALUES (?, ?, ?, ?) " +
                 "ON DUPLICATE KEY UPDATE rating_value = ?";
@@ -137,7 +133,6 @@ public class ResourceDAO {
         }
     }
 
-    // 🏛️ ডাটাবেজ থেকে সব ডিপার্টমেন্ট কোড নিয়ে আসার মেথড
     public List<String> getAllDepartments() {
         List<String> depts = new ArrayList<>();
         String query = "SELECT dept_code FROM departments ORDER BY dept_code ASC";
@@ -153,7 +148,6 @@ public class ResourceDAO {
         return depts;
     }
 
-    // 📚 নির্দিষ্ট ডিপার্টমেন্ট অনুযায়ী সব কোর্স কোড নিয়ে আসার মেথড
     public List<String> getCoursesByDepartment(String deptCode) {
         List<String> courses = new ArrayList<>();
         String query = "SELECT c.course_code FROM courses c " +
@@ -174,7 +168,6 @@ public class ResourceDAO {
         return courses;
     }
 
-    // 🎯 [নতুন সংযোজন] ডিপার্টমেন্ট কোড/নাম দিয়ে ডেটাবেজ থেকে আসল ID খোঁজার মেথড
     public int getDepartmentIdByName(String deptCode) {
         String query = "SELECT id FROM departments WHERE dept_code = ?";
         try (Connection conn = database_connection.getConnection();
@@ -189,10 +182,9 @@ public class ResourceDAO {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return -1; // খুঁজে না পাওয়া গেলে -1 রিটার্ন করবে
+        return -1;
     }
 
-    // 🎯 [নতুন সংযোজন] কোর্স কোড দিয়ে ডেটাবেজ থেকে আসল ID খোঁজার মেথড
     public int getCourseIdByName(String courseCode) {
         String query = "SELECT id FROM courses WHERE course_code = ?";
         try (Connection conn = database_connection.getConnection();
@@ -207,6 +199,6 @@ public class ResourceDAO {
         } catch (SQLException e) {
             e.printStackTrace();
         }
-        return -1; // খুঁজে না পাওয়া গেলে -1 রিটার্ন করবে
+        return -1;
     }
 }

@@ -11,11 +11,7 @@ import java.sql.Timestamp;
 
 public class InstructorDAO {
 
-    // =========================================================================
-    // 📥 ১. ডাটাবেজে ইনস্ট্রাক্টর তথ্য সেভ করার মেথড (Sign Up এর জন্য)
-    // =========================================================================
     public boolean saveInstructor(instructor inst) {
-        // SQL কোয়েরিতে formal_pic_url এবং id_card_pic_url যোগ করা হয়েছে (মোট ১২টি কলাম)
         String sql = "INSERT INTO instructor (full_name, username, university, id_or_nid, " +
                 "is_undergraduate, preferred_subject, github_url, email, password_hash, " +
                 "formal_pic_url, id_card_pic_url, created_at) " +
@@ -34,11 +30,9 @@ public class InstructorDAO {
             stmt.setString(8, inst.getEmail());
             stmt.setString(9, inst.getPasswordHash());
 
-            // 📸 নতুন ইমেজ পাথ দুটির গেটার এখানে সেট করা হলো
             stmt.setString(10, inst.getFormalPicUrl());
             stmt.setString(11, inst.getIdCardPicUrl());
 
-            // টাইমস্ট্যাম্প এখন ১২ নম্বর ইন্ডেক্সে চলে গেছে
             stmt.setTimestamp(12, Timestamp.valueOf(inst.getCreatedAt()));
 
             int rowsInserted = stmt.executeUpdate();
@@ -51,9 +45,7 @@ public class InstructorDAO {
         }
     }
 
-    // =========================================================================
-    // 📤 ২. ইউজারনেম দিয়ে ইনস্ট্রাক্টর তথ্য গেট করার মেথড (Login/Fetch এর জন্য)
-    // =========================================================================
+
     public instructor getInstructorByUsername(String username) {
         String sql = "SELECT * FROM instructor WHERE username = ?";
 
@@ -64,7 +56,6 @@ public class InstructorDAO {
 
             try (ResultSet rs = stmt.executeQuery()) {
                 if (rs.next()) {
-                    // ডাটাবেজ থেকে নতুন দুটি কলাম (formal_pic_url, id_card_pic_url) সহ অবজেক্ট তৈরি
                     instructor inst = new instructor(
                             rs.getString("full_name"),
                             rs.getString("username"),
@@ -75,8 +66,8 @@ public class InstructorDAO {
                             rs.getString("github_url"),
                             rs.getString("email"),
                             rs.getString("password_hash"),
-                            rs.getString("formal_pic_url"),  // নতুন ফিল্ড ১
-                            rs.getString("id_card_pic_url")  // নতুন ফিল্ড ২
+                            rs.getString("formal_pic_url"),
+                            rs.getString("id_card_pic_url")
                     );
                     inst.setId(rs.getInt("id"));
                     inst.setCreatedAt(rs.getTimestamp("created_at").toLocalDateTime());
@@ -88,6 +79,6 @@ public class InstructorDAO {
             System.out.println("❌ ডাটাবেজ থেকে ইনস্ট্রাক্টর ডাটা ফেচ করতে সমস্যা হয়েছে!");
             e.printStackTrace();
         }
-        return null; // 🛠️ টাইপো ফিক্সড: 'null c' থেকে পরিবর্তন করে 'null' করা হয়েছে
+        return null;
     }
 }

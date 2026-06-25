@@ -3,7 +3,6 @@ package org.example.university_student_helper.model;
 import java.time.LocalDateTime;
 
 public class instructor {
-    // 🛠️ ১. নতুন আইডি ভেরিয়েবল যুক্ত করা হলো
     private int id;
     private String fullName;
     private String username;
@@ -20,7 +19,6 @@ public class instructor {
 
     public instructor() {}
 
-    // 🛠️ ২. ডাটাবেজ থেকে আইডি সহ ডেটা তুলে অবজেক্ট বানানোর জন্য অল-আর্গুমেন্ট কনস্ট্রাক্টর
     public instructor(int id, String fullName, String username, String university, String idOrNid,
                       boolean isUndergraduate, String preferredSubject, String githubUrl,
                       String email, String passwordHash, String formalPicUrl, String idCardPicUrl, LocalDateTime createdAt) {
@@ -39,7 +37,7 @@ public class instructor {
         this.createdAt = createdAt;
     }
 
-    // নতুন ইন্সট্রাক্টর রেজিস্ট্রেশনের জন্য কনস্ট্রাক্টর (আইডি ছাড়া)
+
     public instructor(String fullName, String username, String university, String idOrNid,
                       boolean isUndergraduate, String preferredSubject, String githubUrl,
                       String email, String passwordHash, String formalPicUrl, String idCardPicUrl) {
@@ -57,7 +55,6 @@ public class instructor {
         this.createdAt = LocalDateTime.now();
     }
 
-    // 🛠️ ৩. আইডি এর জন্য Getter এবং Setter
     public int getId() {
         return id;
     }
