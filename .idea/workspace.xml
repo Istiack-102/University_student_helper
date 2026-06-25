@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="bc631192-5257-45fd-a6b7-b0a1e1d78606" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/dao/OptionDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/dao/QuestionDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/dao/QuizDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/dao/ResultDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/dao/UserDao.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/Option.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/Question.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/Quiz.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/QuizResult.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/QuizResultAnswer.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/com/quickzee/common/util/DBConnection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../../Quick_Zee/src/main/java/module-info.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/InstructorDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/ResourceDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/DAO/UserDAO.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/ContributionScreen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/FreeResourcesScreen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/InstructorDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Login_interface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Main.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/Signup_interface.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/gui/UserDashboard.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/Resource.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/instructor.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/model/user.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/service/InstructorService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/database_connection.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/hash_pass.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/example/university_student_helper/utils/strong_pass_check.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/schema.sql" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../.vscode/settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/../../../.vscode/settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task02.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task02.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task03.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task03.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task04.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task04.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task05.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task05.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab01/task1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/3dArray.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/hometask1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/hometask1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/hometask2.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/hometask2.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/matrixSum.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/matrixSum.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/matrixmulti.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/matrixmulti.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab02/task1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/delete.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/delete.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/insert.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/insert.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/task01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/tassk02.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab03/tassk02.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/bubbleSort.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/bubbleSort.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/margeSort.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/margeSort.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/selectionSort.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab04/selectionSort.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/labReport.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/labReport.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/task01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/task01.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/tempCodeRunnerFile.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab05/tempCodeRunnerFile.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task01.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task02.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task02.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task03.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab06/task03.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab07/Task01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../DSA lab/Lab07/Task01.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/digitsum.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/digitsum.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/fibonacci.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/fibonacci.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/home_prime.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/home_prime.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/home_sort.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/home_sort.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/task03.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/task03.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/tempCodeRunnerFile.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-02/tempCodeRunnerFile.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/hometask1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/hometask1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/hometask2.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/hometask2.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task2.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task2.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task3.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task3.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task4.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task4.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task5.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-03/task5.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home2.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home2.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home3.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home3.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home4.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home4.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home5.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/Home5.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/pratice01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/pratice01.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task01.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task01.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task02.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task02.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task04.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task04.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task05.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/task05.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/tempCodeRunnerFile.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-04/tempCodeRunnerFile.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/filename.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task04.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task04.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task06.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task06.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task08.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task08.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task09.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task09.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task1.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task1.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task2.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task2.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task5.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task5.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task7.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/task7.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/tempCodeRunnerFile.cpp" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../OOP lab/Lab-05/tempCodeRunnerFile.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../Python/hello.py" beforeDir="false" afterPath="$PROJECT_DIR$/../../../Python/hello.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/1.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/1.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/3.exe" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/a.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/a.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/cost_sell.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/cost_sell.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/linkedclass.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/linkedclass.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/positionsum.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/positionsum.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice2.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice2.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice2.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice2.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice3.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice3.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice3.exe" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice3.exe" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice4.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice4.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/pratice5.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/pratice5.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../../c++/tempCodeRunnerFile.cpp" beforeDir="false" afterPath="$PROJECT_DIR$/../../../c++/tempCodeRunnerFile.cpp" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/Database.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/Database.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/Main.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/algorithms/PathFinder.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/algorithms/PathFinder.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/algorithms/ResourceAllocator.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/algorithms/ResourceAllocator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/AllocationController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/AllocationController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/DashboardController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/DashboardController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/ItemController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/ItemController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/LoginController.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/controllers/LoginController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/AreaDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/AreaDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/InventoryDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/InventoryDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/ItemDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/ItemDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/RoadDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/RoadDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/ShipmentDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/ShipmentDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/VehicleDAO.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/java/com/emergency/dao/VehicleDAO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/allocation.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/areas.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/dashboard.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/inventory.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/items.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/login.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/roads.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/fxml/vehicles.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/styles/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/../../Emergency Resource Allocation System/src/main/resources/styles/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/.mvn/wrapper/maven-wrapper.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/mvnw" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/mvnw.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Main/MainApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Main/MainApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/DashboardGui.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/DashboardGui.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/LoginGui.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/LoginGui.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/RegisterGui.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/RegisterGui.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Rider/UserDB.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/Gui/LoginGUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/Gui/LoginGUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/Gui/RegisterGUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/Gui/RegisterGUI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/UserDB.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/User/UserDB.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Utils/PasswordUtil.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/Utils/PasswordUtil.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/module-info.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/module-info.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/shortestpathfinder/ShortestPathApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../ShortestPathFinder/src/main/java/shortestpathfinder/ShortestPathApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../demo/src/main/resources/hi.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../demo3/src/main/resources/com/example/demo3/Scence2.fxml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../demo8/src/main/java/com/example/AttractiveLoginForm.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../demo8/src/main/java/com/example/AttractiveLoginForm.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../newFXml/src/main/java/Animation/LoginFormWithAnimation.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../newFXml/src/main/java/Animation/LoginFormWithAnimation.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../prative.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../prative.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../tempCodeRunnerFile.java" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3FWu9YzHqF5sFPzaDOE8TsAlSVa" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.HelloApplication.executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.database_connection.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="bc631192-5257-45fd-a6b7-b0a1e1d78606" name="Changes" comment="" />
+      <created>1782202999887</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1782202999887</updated>
+    </task>
+    <servers />
+  </component>
+</project>
